@@ -106,7 +106,7 @@ ui <- page_navbar(
 
   nav_panel("Classify a burrow",
     layout_sidebar(
-      sidebar = sidebar(width = 320,
+      sidebar = sidebar(width = 320, open = "always",
         p(class = "text-muted small",
           "Enter measurements taken at the burrow's main entrance (the one with the largest soil fan), following the Field protocol."),
         lapply(seq_len(nrow(raw_vars)), num_input),
