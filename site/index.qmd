@@ -1,0 +1,77 @@
+---
+title: "Badger Burrow Classifier"
+subtitle: "Telling natal, summer and winter burrows of the North American badger apart"
+format:
+  html:
+    theme: flatly
+    toc: true
+---
+
+::: {.callout-tip}
+## Try the tool
+**[Open the Badger Burrow Classifier](https://YOUR-APP-URL)** – enter seven field measurements and get the most likely burrow type.
+:::
+
+## Why it matters
+
+Burrows used for winter and for raising young are long-term residences and important for conservation of the endangered *jeffersonii* badger in Canada. Summer burrows are often used for a single night. Being able to tell them apart in the field helps focus protection where it counts.
+
+## The method
+
+We measured vegetation and construction features at 133 burrows used by 16 radio-collared badgers in the Cariboo Region of British Columbia (2009–2011), classified by when they were occupied. A linear discriminant analysis selected seven variables:
+
+| Variable | What it reflects |
+|---|---|
+| Grass cover | Predator avoidance / open habitat |
+| Number of entrances | Length of stay |
+| Maximum soil fan length | Length of stay |
+| Coarse woody debris cover | Thermal and security cover |
+| Litter cover | Thermal cover |
+| Canopy cover | Thermal cover |
+| Shrub cover | Thermal cover |
+
+Natal and winter burrows had more cover and larger soil fans than summer burrows; natal burrows also had more entrances.
+
+## How well it works
+
+- 77% of study burrows classified correctly (74% with leave-one-out cross-validation).
+- Summer burrows were identified reliably (89%); natal (58%) and winter (44%) burrows less so.
+
+## How to use the results
+
+The tool is a **screening aid, not a definitive classification**.
+
+- **Natal or winter result:** likely a long-term residence. Prioritise it for protection or a field check. In testing, 27 of 37 such calls were correct.
+- **Summer result:** probably transient, but not ruled out. About 1 in 5 burrows called "summer" was actually a natal or winter burrow, so a summer result is not clearance to disturb a burrow.
+- Where a decision matters, confirm with field evidence of seasonal use.
+
+## Limitations
+
+- Overall accuracy (74%) is only modestly better than calling every burrow "summer" (65%); agreement beyond chance is moderate (kappa 0.46).
+- One region, a small female-biased sample, and no independent validation. Natal burrows rest on 12 cases.
+- Variables were chosen by stepwise selection on the same data, so accuracy is probably somewhat optimistic.
+- The tool reflects the study's mix of burrow types, so it leans toward "summer".
+
+## Badger protections
+
+The *jeffersonii* badger is listed as Endangered under the federal *Species at Risk Act* and is protected from capture and killing under the B.C. *Wildlife Act*. In the Kootenay Boundary Region, badger burrows are wildlife habitat features under the *Forest and Range Practices Act*. No federal residence description has been published, so **treat every badger burrow as protected** and discuss any activity near a burrow with the Canadian Wildlife Service (ECCC) and the Province before you start. Details and sources are in the app's Badger protections tab.
+
+**More information:** [Badgers in BC (badgers.bc.ca)](https://badgers.bc.ca) has information on badgers and their conservation in B.C., and a page to [report a badger sighting](https://badgers.bc.ca/report-a-badger/).
+
+## Disclaimer
+
+The tool is provided as is, for information and research purposes only, without warranty of any kind. It is a screening aid and must not be the sole basis for any decision. It was developed for the Cariboo Region of British Columbia; use elsewhere is not advised. Users are solely responsible for how they use it, and the authors accept no liability for any use of the tool or its results. Full terms are in the app. Contributing burrow data is optional but very welcome.
+
+## Acknowledgements
+
+**Original study.** Jonquil Crosby, Cara Lamont, Michael Packham, Hamish Nicolson, Kayla Straume and Cristen Symes assisted with winter field work. Nicole Heim contributed to early examination of seasonal burrows. Melvin Louis and the Canoe Creek First Nation provided support through the field season. Funding and support came from the British Columbia Ministry of Transportation and Infrastructure, the British Columbia Ministry of Environment, the Natural Sciences and Engineering Research Council of Canada and the Habitat Conservation Trust Fund. Work was conducted under BC Ministry of Environment permit WL10-65208 and Thompson Rivers University Animal Ethics protocol AUP 2009-30R.
+
+**Data contributors.** We thank everyone who contributes burrow data to test and improve this tool; contributors who choose to be acknowledged are listed in the app.
+
+**Use of AI.** The model, field data and research are the work of Symes et al. (2019); AI had no role in them. This app and its supporting documents were developed with the assistance of Claude, an AI model made by Anthropic. Claude helped write the app code and draft the text, and verified the app against the original research: it reproduced the published model from the study data and checked every prediction against the paper's results. Stephen Symes reviewed the work and is responsible for the app and its content.
+
+Anthropic. 2026. Claude (Opus 5.5) [Large language model]. <https://www.anthropic.com/claude>
+
+## Citation
+
+Symes, S. A., Klafki, R., Packham, R. and Larsen, K. W. 2019. Discriminating different-purpose burrows of the North American badger *Taxidea taxus*. *Wildlife Biology* 2019: wlb.00528. <https://doi.org/10.2981/wlb.00528>

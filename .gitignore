@@ -1,0 +1,9 @@
+# Never commit contributions (they contain burrow locations) or the Google key
+submissions/
+.Renviron
+service-account*.json
+*-key.json
+# R / RStudio clutter
+.Rhistory
+.RData
+.Rproj.user/
