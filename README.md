@@ -4,7 +4,7 @@ A screening tool that estimates whether a North American badger (*Taxidea taxus 
 
 > Symes, S. A., Klafki, R., Packham, R. and Larsen, K. W. 2019. Discriminating different-purpose burrows of the North American badger *Taxidea taxus*. *Wildlife Biology* 2019: wlb.00528. https://doi.org/10.2981/wlb.00528
 
-**Use the app:** [https://connect.posit.cloud/samsara604/content/01a2a3d4-8b95-95b8-d36c-de7480c0c34c]
+**Use the app:** https://connect.posit.cloud/samsara604/content/01a2a3d4-8b95-95b8-d36c-de7480c0c34c
 
 > **Screening tool only.** Do not treat a result as a definitive classification unless it is supported by other evidence (e.g. telemetry, remote camera, seasonal occupancy).
 > **Developed only for the Cariboo Region of British Columbia, Canada.** Use elsewhere is not advised.

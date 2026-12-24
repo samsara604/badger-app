@@ -154,8 +154,8 @@ ui <- page_navbar(
 
   nav_panel("Contribute data",
     div(class = "alert alert-info",
-        strong("Contributing is a condition of use. "),
-        "Submit the measurements and location of every burrow you assess. Burrows with a confirmed type (from telemetry, remote camera, kits seen, or winter occupancy) are the most valuable: they let us test and improve the model. ",
+        strong("Contributing is optional, and very welcome. "),
+        "If you can, submit the measurements and location of burrows you assess. Burrows with a confirmed type (from telemetry, remote camera, kits seen, or winter occupancy) are the most valuable: they let us test and improve the model. ",
         "Locations are stored privately and never published (see Privacy)."),
     navset_card_tab(
       nav_panel("One burrow",
@@ -413,7 +413,7 @@ server <- function(input, output, session) {
       for (g in c("NB", "SB", "WB")) out[[paste0("prob_", g)]][ok] <- round(r$posterior[, g], 3)
     }
     out$notes <- notes
-    list(msg = sprintf("%d of %d rows classified. Please also submit these burrows on the 'Contribute data' tab.", sum(ok), nrow(df)),
+    list(msg = sprintf("%d of %d rows classified. If you can share them, please consider submitting these burrows on the 'Contribute data' tab.", sum(ok), nrow(df)),
          out = out)
   })
 

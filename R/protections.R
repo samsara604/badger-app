@@ -41,9 +41,9 @@ protections_ui <- function() tagList(
   h4("Wildlife Act (British Columbia)"),
   tags$ul(
     tags$li("Badgers are protected from capture and killing. Hunting and trapping are not permitted in British Columbia."),
-    tags$li("'harass' includes worry, exhaust, fatigue, annoy, plague, pester, tease or torment"),
-     tags$li("'Hunt' is defined broadly: chasing, pursuing, following, stalking or lying in wait for wildlife. Because there is no open season for badgers, doing so is an offence."),
-    tags$li("It is an offence to herd or harass wildlife using a motor vehicle, aircraft, boat or other mechanical device (s. 27). Under the Act, 'harass' includes to worry, exhaust, fatigue, annoy, plague, pester, tease or torment.")
+    tags$li("'Harass' includes worry, exhaust, fatigue, annoy, plague, pester, tease or torment."),
+    tags$li("'Hunt' is defined broadly: chasing, pursuing, following, stalking or lying in wait for wildlife. Because there is no open season for badgers, doing so is an offence."),
+    tags$li("It is an offence to herd or harass wildlife using a motor vehicle, aircraft, boat or other mechanical device (s. 27).")
   ),
   p(strong("Do not chase, pursue, follow, harass or otherwise disturb badgers or their burrows."),
     " Disturbing or harassing a badger, or damaging its burrow, can also be an offence under the federal ",
