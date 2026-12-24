@@ -59,7 +59,7 @@ Note: the paper's Figure 4 colours points by PREDICTED class (counts 12/96/25 = 
 - Proportion of trace LD1 67%, LD2 33%
 
 ## Features
-- Agree-before-use popup every session (disclaimer, terms incl. data-contribution commitment, privacy); app blocked until accepted
+- Agree-before-use popup every session (disclaimer, terms, privacy; data contribution is optional); app blocked until accepted
 - Single-burrow form with validation (errors for blanks/impossible values, warnings outside study range) and a one-click result CSV (inputs, prediction, probabilities, interpretation, caveats, citation); 'nothing stored' note on Classify and Batch tabs
 - Batch mode: CSV upload/download, template download; every classified row's notes carry the screening-only and Cariboo-only caveats
 - Field protocol tab + printable PDFs (`www/`, built by `tools/make_field_pdfs.py`): 2 m radius plot centred on main entrance, cover to nearest 5%
@@ -67,7 +67,7 @@ Note: the paper's Figure 4 colours points by PREDICTED class (counts 12/96/25 = 
 - About tab: method, study area, sample size, accuracy, how to use, limitations, citation
 - Badger protections tab (`R/protections.R`): SARA (Endangered, Schedule 1; no residence description, so treat all burrows as protected and consult CWS/ECCC), BC Wildlife Act, FRPA wildlife habitat features (Kootenay Boundary order, 2018) and Identified Wildlife; sources linked; re-check before each release
 - Terms & disclaimer tab; footer reminder on every page
-- Acknowledgements (About tab): original study, opt-in data contributors (list kept by hand in `R/acknowledgements.R`), AI-use disclosure and citation of Claude (Anthropic); footer credit
+- Acknowledgements (About tab): original study, opt-in data contributors (list kept by hand in `R/acknowledgements.R`), AI-use disclosure and citation of Claude (Anthropic). No AI credit in the footer (author's decision); disclosure states the model and research are the authors' own
 
 ## Required caveats (author's decision; must appear wherever results are shown)
 - Screening tool only: not a definitive classification unless supported by other evidence
@@ -95,5 +95,12 @@ Note: the paper's Figure 4 colours points by PREDICTED class (counts 12/96/25 = 
 - Simple, mobile-friendly layout; plain-language labels; units next to every input
 
 ## Review log (2026-12-21, external AI review)
-- Kept by decision: terms popup every session (liability); contribution as a condition of use (author's call, pending reconsideration); exact Table 4 checks in fit_model.R; no coordinate fuzzing (precision needed for validation; protected by access instead).
+- Kept by decision: terms popup every session (liability); exact Table 4 checks in fit_model.R; no coordinate fuzzing (precision needed for validation; protected by access instead).
 - Contribution dates: accept YYYY-MM-DD, YYYY/MM/DD, 15-Jul-2026, Jul 15 2026; reject day/month-ambiguous forms and implausible years.
+- 2026-12-21: data contribution made OPTIONAL (author's decision, following review); terms version Draft 3.
+
+## Maintainer notes (moved from README, 2026-12-23)
+- Hosting: Posit Connect Cloud (free plan, public GitHub repo, auto-publish on push). Secrets: BADGER_GSHEET_ID, BADGER_CONTACTS_GSHEET_ID, BADGER_GSA_JSON (full key text). Locally use .Renviron (git-ignored).
+- Google Sheets: tabs named exactly `burrows` and `contributors`; header rows = `burrow_cols` and `contributor_cols` in R/storage.R; share with the service account as Editor.
+- Acknowledging contributors: copy `acknowledge_as` from contributor rows where acknowledge = TRUE into `data_contributors` in R/acknowledgements.R, then commit and push.
+- Re-run rsconnect::writeManifest() after adding packages. 
